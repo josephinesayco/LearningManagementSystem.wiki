@@ -1,3 +1,3 @@
 Welcome to the LearningManagementSystem wiki!
 
-![ddd](file:///Users/GXA008M/Desktop/pictures/cat3.jpg)
+![](https://tadaku-tokyo.s3.amazonaws.com/uploads/photo/image/113251/DSC_0643.JPG)
